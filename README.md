@@ -155,8 +155,8 @@ the largest contribution to sales and profit.
 ## 10. Live Dashboard
 
 **Streamlit Application URL:**
-
-To be added after deployment.
+t
+[To be added after deploymen.](https://global-superstore-bi-dashboard-kue4sqyrpk4qkrr3rekpwn.streamlit.app/)
 
 ## 11. Project Conclusion
 
